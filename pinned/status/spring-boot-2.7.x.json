@@ -1,10 +1,10 @@
 {
   "line": "spring-boot-2.7.x",
   "book_version": "v2026.11.18.2",
-  "as_of": "2026-11-18T11:38:17Z",
+  "as_of": "2026-12-09T11:55:23Z",
   "status": "in progress",
   "chain": "complete",
-  "in_scope": 363,
+  "in_scope": 371,
   "fixed": [
     {
       "cve": "CVE-2022-1471",
@@ -530,6 +530,10 @@
       "library": "ch.qos.logback:logback-core"
     },
     {
+      "cve": "CVE-2026-106012",
+      "library": "org.apache.tomcat.embed:tomcat-embed-core"
+    },
+    {
       "cve": "CVE-2026-106121",
       "library": "com.rabbitmq:amqp-client"
     },
@@ -564,6 +568,30 @@
     {
       "cve": "CVE-2026-113730",
       "library": "ognl:ognl"
+    },
+    {
+      "cve": "CVE-2026-116561",
+      "library": "org.apache.tomcat.embed:tomcat-embed-core"
+    },
+    {
+      "cve": "CVE-2026-116600",
+      "library": "org.apache.tomcat.embed:tomcat-embed-websocket"
+    },
+    {
+      "cve": "CVE-2026-116830",
+      "library": "org.apache.tomcat.embed:tomcat-embed-core"
+    },
+    {
+      "cve": "CVE-2026-118233",
+      "library": "org.apache.tomcat.embed:tomcat-embed-core"
+    },
+    {
+      "cve": "CVE-2026-118436",
+      "library": "org.apache.tomcat.embed:tomcat-embed-core"
+    },
+    {
+      "cve": "CVE-2026-121649",
+      "library": "org.apache.tomcat.embed:tomcat-embed-core"
     },
     {
       "cve": "CVE-2026-1225",
@@ -1236,6 +1264,10 @@
     {
       "cve": "CVE-2026-56819",
       "library": "io.netty:netty-codec-http2"
+    },
+    {
+      "cve": "CVE-2026-59281",
+      "library": "org.springframework:spring-web"
     },
     {
       "cve": "CVE-2026-59286",
