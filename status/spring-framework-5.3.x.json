@@ -1,10 +1,10 @@
 {
   "line": "spring-framework-5.3.x",
   "book_version": "v2026.11.18.2",
-  "as_of": "2026-11-18T11:38:17Z",
+  "as_of": "2026-12-09T11:55:23Z",
   "status": "not fixed",
   "chain": "",
-  "in_scope": 47,
+  "in_scope": 48,
   "fixed": [],
   "in_progress": [],
   "open": [
@@ -191,6 +191,10 @@
     {
       "cve": "CVE-2026-47893",
       "library": "org.springframework:spring-webflux"
+    },
+    {
+      "cve": "CVE-2026-59281",
+      "library": "org.springframework:spring-web"
     },
     {
       "cve": "CVE-2026-59313",
