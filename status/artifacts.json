@@ -25,27 +25,32 @@
         },
         "producer": {
           "state": "present",
-          "checked_at": "2026-11-19T08:02:45Z"
+          "checked_at": "2026-12-10T02:34:29Z"
         },
         "verdict": {
           "state": "present",
           "checked_at": "2026-10-24T13:32:52Z"
         },
         "fork": {
-          "state": "present",
-          "checked_at": "2026-11-19T08:02:45Z"
+          "state": "not checked",
+          "reason": "GitHub did not answer",
+          "detail": "reading repository lab-569dea/patch-crypto-js: Get \"https://api.github.com/repos/lab-569dea/patch-crypto-js\": unexpected EOF",
+          "unanswered": true,
+          "checked_at": "2026-12-10T02:34:51Z"
         },
         "tag": {
-          "state": "present",
-          "checked_at": "2026-11-19T08:02:45Z"
+          "state": "not checked",
+          "reason": "the fork could not be checked",
+          "unanswered": true,
+          "checked_at": "2026-12-10T02:34:51Z"
         },
         "upload": {
           "state": "present",
-          "checked_at": "2026-11-19T08:02:45Z"
+          "checked_at": "2026-12-10T02:34:51Z"
         },
         "tagger": {
           "state": "present",
-          "checked_at": "2026-11-19T08:02:45Z"
+          "checked_at": "2026-12-10T02:34:51Z"
         }
       },
       "chain": "complete",
@@ -79,27 +84,32 @@
         },
         "producer": {
           "state": "present",
-          "checked_at": "2026-11-19T08:02:44Z"
+          "checked_at": "2026-12-10T02:05:06Z"
         },
         "verdict": {
           "state": "present",
           "checked_at": "2026-10-22T14:25:09Z"
         },
         "fork": {
-          "state": "present",
-          "checked_at": "2026-11-19T07:32:55Z"
+          "state": "not checked",
+          "reason": "GitHub did not answer",
+          "detail": "reading repository lab-569dea/patch-snakeyaml: Get \"https://api.github.com/repos/lab-569dea/patch-snakeyaml\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)",
+          "unanswered": true,
+          "checked_at": "2026-12-10T02:34:29Z"
         },
         "tag": {
-          "state": "present",
-          "checked_at": "2026-11-19T08:02:45Z"
+          "state": "not checked",
+          "reason": "the fork could not be checked",
+          "unanswered": true,
+          "checked_at": "2026-12-10T02:34:29Z"
         },
         "upload": {
           "state": "present",
-          "checked_at": "2026-11-19T08:02:45Z"
+          "checked_at": "2026-12-10T02:34:29Z"
         },
         "tagger": {
           "state": "present",
-          "checked_at": "2026-11-19T08:02:45Z"
+          "checked_at": "2026-12-10T02:34:29Z"
         }
       },
       "chain": "complete",
@@ -122,7 +132,7 @@
         "evidence": {
           "state": "missing",
           "reason": "no evidence file next to oseralab-gate-probe-0.0.1+osera.patch.1",
-          "checked_at": "2026-11-19T08:02:03Z"
+          "checked_at": "2026-12-10T02:51:05Z"
         },
         "signatures": {
           "state": "failed",
@@ -132,37 +142,37 @@
         "document": {
           "state": "missing",
           "reason": "no vulnerability document next to the pom (oseralab_gate_probe-0.0.1+osera.patch.1-cyclonedx.json)",
-          "checked_at": "2026-11-19T08:02:03Z"
+          "checked_at": "2026-12-10T02:51:05Z"
         },
         "producer": {
           "state": "missing",
           "reason": "the evidence names no producer",
-          "checked_at": "2026-11-19T08:02:45Z"
+          "checked_at": "2026-12-10T02:51:05Z"
         },
         "verdict": {
           "state": "missing",
           "reason": "no verdict for 0.0.1+osera.patch.1 in osera-releases-raw-01",
-          "checked_at": "2026-11-19T08:02:03Z"
+          "checked_at": "2026-12-10T02:51:05Z"
         },
         "fork": {
           "state": "missing",
           "reason": "the fork patch-oseralab-gate-probe is missing",
-          "checked_at": "2026-11-19T08:02:03Z"
+          "checked_at": "2026-12-10T02:51:05Z"
         },
         "tag": {
           "state": "not checked",
           "reason": "the fork is missing",
-          "checked_at": "2026-11-19T08:02:45Z"
+          "checked_at": "2026-12-10T02:51:05Z"
         },
         "upload": {
           "state": "not checked",
           "reason": "no verdict to read the upload account from",
-          "checked_at": "2026-11-19T08:02:45Z"
+          "checked_at": "2026-12-10T02:51:05Z"
         },
         "tagger": {
           "state": "not checked",
           "reason": "no verdict to read the tag pusher from",
-          "checked_at": "2026-11-19T08:02:45Z"
+          "checked_at": "2026-12-10T02:51:05Z"
         }
       },
       "chain": "failed",
@@ -194,27 +204,32 @@
         },
         "producer": {
           "state": "present",
-          "checked_at": "2026-11-19T08:02:45Z"
+          "checked_at": "2026-12-10T02:34:51Z"
         },
         "verdict": {
           "state": "present",
           "checked_at": "2026-10-24T13:32:54Z"
         },
         "fork": {
-          "state": "present",
-          "checked_at": "2026-11-19T08:02:02Z"
+          "state": "not checked",
+          "reason": "GitHub did not answer",
+          "detail": "reading repository lab-569dea/patch-requests: Get \"https://api.github.com/repos/lab-569dea/patch-requests\": unexpected EOF",
+          "unanswered": true,
+          "checked_at": "2026-12-10T02:51:05Z"
         },
         "tag": {
-          "state": "present",
-          "checked_at": "2026-11-19T08:02:45Z"
+          "state": "not checked",
+          "reason": "the fork could not be checked",
+          "unanswered": true,
+          "checked_at": "2026-12-10T02:51:05Z"
         },
         "upload": {
           "state": "present",
-          "checked_at": "2026-11-19T08:02:45Z"
+          "checked_at": "2026-12-10T02:51:05Z"
         },
         "tagger": {
           "state": "present",
-          "checked_at": "2026-11-19T08:02:45Z"
+          "checked_at": "2026-12-10T02:51:05Z"
         }
       },
       "chain": "complete",
